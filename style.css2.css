@@ -1,0 +1,139 @@
+
+/* Reset */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+background-color: azure;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.container{
+width: 600px;
+margin: 40px auto;
+background-color: white;
+padding: 20px;
+border-radius: 8px;
+
+}
+h1{
+text-align: center;
+margin-bottom: 20px;
+color: #2c3e50;;
+}
+form{
+    margin-bottom: 20px;
+}
+label{
+display: block;
+margin-bottom: 7px;
+margin-top: 5px;
+font-weight: bold;
+}
+input{
+width: 100%;
+margin-bottom: 10px;
+padding: 10px;
+border: 1px solid gray;
+border-radius: 5px;
+}
+button{
+    padding: 10px;
+    background-color: royalblue;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.button-container{
+    text-align: center;
+}
+.add-btn{
+    width: 50%;
+}
+button:hover{
+    background-color: blue;
+}
+
+
+.search-section{
+    margin: 20px 0;
+}
+.sort-section{
+    margin-bottom: 20px;
+}
+select{
+width: 100%;
+padding: 10px;
+margin-top: 5px;
+}
+table{
+width: 100%;
+border-collapse: collapse;
+}
+th{
+background-color: royalblue;
+color: white;
+padding: 10px;
+}
+td{
+ padding: 15px;
+ text-align: center;
+ border-bottom: 1px solid #ddd;
+}
+tbody tr:nth-child(even) {
+    background-color: #f8f9fa;
+}
+
+.footer{
+margin-top: 20px;
+padding-top: 15px;
+text-align: center;
+font-weight: bold;
+border-top: 1px solid #ddd;
+}
+.footer span {
+color: royalblue;
+font-size: 18px;
+margin-top: 0px25;
+}
+.empty-message {
+    text-align: center;
+    color: #999;
+    padding: 20px 0;
+}
+
+
+.action-buttons {
+    min-width: 120px;
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+}
+
+.action-buttons button {
+    width: auto;
+}
+
+/* Action Buttons */
+.action-buttons{
+    min-width: 120px;
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+}
+
+.action-buttons button{
+    width: auto;
+}
+
+/* Edit Button */
+.action-buttons button:first-child{
+    background-color: royalblue;
+}
+
+/* Delete Button */
+.action-buttons button:last-child{
+    background-color: crimson;
+}
